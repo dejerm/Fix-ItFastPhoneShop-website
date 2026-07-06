@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add to Cart</title>
+    <link rel="stylesheet" href="../All css styling/style.css">
+    <link rel="stylesheet" href="../All css styling/add to cart.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="contact-info">
+            <span>&#128205; 001 Street, Takoradi, Ghana</span>
+            <span>&#128337; Mon - Fri: 09.00 AM - 09.00 PM</span>
+        </div>
+        <div class="social-links">
+            <span>&#128222;+233(0) 123456789 or +233(0) 123456789</span>
+
+            <a href="#">&#x1F426;</a>
+            <a href="#">&#xf16d;</a>
+            <a href="#">&#xf08c;</a>
+        </div>
+    </header>
+    
+    <nav class="navbar">
+        <h1 class="logo"> Fix-it Fast</h1>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../product.html">Products</a></li>
+            <li><a href="../purchase.html">Purchase</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../login.html">Login</a></li>
+            <li><a href="../signup.html">Sign Up</a></li>
+        </ul>
+    </nav><br>
+
+    <div class="container">
+        <section>
+            <h1>PRODUCT</h1><br><br><br>
+            <img src="../assets/protector/p2.png" alt="Laptop">
+            <h3></h3>
+            <p>Price: GHS 1,500</p>
+        </section>
+
+        <section class="form">
+            <h1>DELIVERY INFO.</h1>
+            <form>
+                <input class="input" type="text" id="name" name="name" placeholder="Delivery Name....." required>
+                <span id="nameSpan"></span>
+                <br>
+
+                <input class="input" type="email" id="email" name="email" placeholder="Email Address....." required>
+                <span id="emailSpan"></span>
+                <br>
+
+                <input class="input" type="text" id="contact" name="contact" placeholder="Phone Number....." required>
+                <span id="contactSpan"></span>
+                <br>
+
+                <input class="input" type="text" id="address" name="address" placeholder="Delivery Address....." required>
+                <span id="addressSpan"></span>
+                <br><br>
+
+                <label class="payment" for="payment">Select Payment Method</label><br><br>
+                <input type="radio" id="momoRadio" name="radio" required><span class="legend">Mobile Money</span><br>
+                <input class="input" type="text" class="momo" id="momo" name="payment" placeholder="Mobile Money Number......"><br><br>
+
+                <div>
+                    <legend><input type="radio" id="cardRadio" name="radio" required><span>Credit Card</span><br><br></legend>
+                    <fieldset class="bank">
+
+                        <label for="card-number">Card Number</label>
+                        <input class="input" type="text" id="card-number" name="card" minlength="16" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="16" required><br>
+
+                        <label for="expiry-date">Expiry Date</label>
+                        <input type="text" class="input" id="expiry-date" name="card" minlength="4" maxlength="4" placeholder="MM/YY" required><br>
+
+                        <label for="cvv">CVV</label>
+                        <input class="input" type="text" id="cvv" maxlength="3" minlength="3" name="card" placeholder="XXX" required><br><br>
+                    </fieldset>
+                </div><br>
+
+                <button id="proceed" class="btn" type="submit">Proceed</button>
+            </form>
+        </section>
+    </div><br>
+    
+
+    <footer class="footer">
+        <div class="column">
+            <h3>Address</h3>
+            <p>001 Street, Takoradi, Ghana</p>
+            <p>+233(0) 123456789 <br> +233(0) 123456789</p>
+            <p>dejermgh@gmail.com</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i><img src="../assets/fontawesome-free-6.7.1-desktop/svgs/brands/facebook.svg" alt=""></a>
+                <a href="https://www.twitter.com/"><i class="fab fa-twitter"></i><img src="../assets/fontawesome-free-6.7.1-desktop/svgs/brands/x-twitter.svg" alt=""></a>
+                <a href="https://www.instagram.com/"><i class="fab fa-youtube"></i><img src="../assets/fontawesome-free-6.7.1-desktop/svgs/brands/instagram.svg" alt=""></a>
+                <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i><img src="../assets/fontawesome-free-6.7.1-desktop/svgs/brands/linkedin.svg" alt=""></a>
+            </div>
+        </div>
+
+        <div class="column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="../about.html">About Us</a></li>
+                <li><a href="../contact.html">Contact Us</a></li>
+                <li><a href="../product.html">Our Products</a></li>
+                <li><a href="../purchase.html">Purchase Products</a></li>
+                <li><a href="../signup.html">Sign up</a></li>
+            </ul>
+        </div>
+
+        <div class="column newsletter">
+            <h3>Newsletter</h3>
+            <p>Subscribe to our newsletter for updates on new phones and accessories.</p>
+            <form>
+                <input type="email" placeholder="Your email">
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Fix-it Fast Website, All Rights Reserved.</p>
+            <p>Designed by <a href="./creator info.html">Julius Creation</a></p>
+        </div>
+    </footer>
+
+    <script src="../javascript/add to cart.js"></script>
+    <script src="../javascript/end.js"></script>
+</body>
+</html>

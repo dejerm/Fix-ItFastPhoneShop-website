@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="./All css styling/style.css">
+    <link rel="stylesheet" href="./All css styling/signup.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="contact-info">
+            <span>&#128205; 001 Street, Takoradi, Ghana</span>
+            <span>&#128337; Mon - Fri: 09.00 AM - 09.00 PM</span>
+        </div>
+        <div class="social-links">
+            <span>&#128222;+233(0) 123456789 or +233(0) 123456789</span>
+
+            <a href="#">&#x1F426;</a>
+            <a href="#">&#xf16d;</a>
+            <a href="#">&#xf08c;</a>
+        </div>
+    </header>
+    
+    <nav class="navbar">
+        <h1 class="logo"> Fix-it Fast</h1>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./product.html">Products</a></li>
+            <li><a href="./purchase.html">Purchase</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Registration Details</h2>
+            <form class="form"><br>
+                <label for="fname">First Name:</label>
+                <input class="input" type="text" id="fname" name="fname" placeholder="Enter First Name...."><br>
+                <span id="fnameSpan"></span>
+                <br><br>
+
+                <label for="mname">Other Names:</label>
+                <input class="input" type="text" id="mname" name="mname" placeholder="Enter Other Name...."><br><br>
+
+                <label for="sname">Surname:</label>
+                <input class="input" type="text" id="sname" name="sname" placeholder="Enter Surname...."><br>
+                <span id="lnameSpan"></span>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input class="input" type="email" id="email" name="email" placeholder="Enter your Email...."><br>
+                <span id="emailSpan"></span>
+                <br><br>
+
+                <label for="number">Phone Number:</label>
+                <input class="input" type="text" id="number" name="number" placeholder="Enter Contact Number...."><br>
+                <span id="contactSpan"></span>
+                <br><br>
+
+                <label for="password">Password</label>
+                <input class="input" type="password" id="password" name="password" placeholder="Enter Password...." minlength="8" maxlength="20" ><br>
+                <span id="pwordSpan"></span>
+                <br>
+                <input class="input" type="password" id="retry" name="password" placeholder="Re-Enter Password...." minlength="8" maxlength="20" ><br>
+                <span id="retrySpan"></span>
+                <br>
+
+                <button id="btn" class="button" type="submit">Register</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Our Location: 001 Street, Takoradi, Ghana</h2>
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509446!2d144.95373531531707!3d-37.
+            81627974202145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf5779f1f2c8f88a!2s
+            Your%20Business%20Location!5e0!3m2!1sen!2sus!4v1611817090716!5m2!1sen!2sus" 
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" frameborder="0"></iframe>
+        </section>
+    </main><br><br>
+
+
+
+    <footer class="footer">
+        <div class="column">
+            <h3>Address</h3>
+            <p>001 Street, Takoradi, Ghana</p>
+            <p>+233(0) 123456789 <br> +233(0) 123456789</p>
+            <p>dejermgh@gmail.com</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i><img src="./assets/fontawesome-free-6.7.1-desktop/svgs/brands/facebook.svg" alt=""></a>
+                <a href="https://www.twitter.com/"><i class="fab fa-twitter"></i><img src="./assets/fontawesome-free-6.7.1-desktop/svgs/brands/x-twitter.svg" alt=""></a>
+                <a href="https://www.instagram.com/"><i class="fab fa-youtube"></i><img src="./assets/fontawesome-free-6.7.1-desktop/svgs/brands/instagram.svg" alt=""></a>
+                <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i><img src="./assets/fontawesome-free-6.7.1-desktop/svgs/brands/linkedin.svg" alt=""></a>
+            </div>
+        </div>
+
+        <div class="column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./contact.html">Contact Us</a></li>
+                <li><a href="./product.html">Our Products</a></li>
+                <li><a href="./purchase.html">Purchase Products</a></li>
+                <li><a href="./signup.html">Sign up</a></li>
+            </ul>
+        </div>
+
+        <div class="column newsletter">
+            <h3>Newsletter</h3>
+            <p>Subscribe to our newsletter for updates on new phones and accessories.</p>
+            <form>
+                <input type="email" placeholder="Your email">
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Fix-it Fast Website, All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./javascript/signup.js"></script>
+</body>
+</html>

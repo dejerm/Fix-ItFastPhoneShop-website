@@ -1,0 +1,124 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+}
+
+.contact-form, .contact-details{
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    width: 50%;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form h2, .contact-details h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-details{
+    width: 90%;
+}
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+form label{
+    display: flex;
+    margin: 10px 0 5px;
+}
+
+form input, form textarea{
+    width: 98%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.faq{
+    text-decoration: none;
+    color: #333;
+    align-items: center;
+}
+
+.faq:hover{
+    background-color: rgb(240, 154, 154);
+    border-radius: 5px;
+    padding: 5px;
+    transition: all 0.5s linear;
+}
+
+.button{
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    width: 100%;
+}
+
+.button:hover{
+    color: white;
+    background-color: red;
+}
+
+.map{
+    margin-left: 35px;
+}
+
+h2{
+    text-align: center;
+}
+
+@media screen and (max-width:1300px) {
+    .map iframe{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:996px) {
+    .contact-form, .contact-details{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .map iframe{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .contact-form, .contact-details{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .map iframe{
+        width: 95%;
+    }
+
+    .top-bar{
+        display: none;
+    }
+
+    .navbar{
+        display: flex;
+        flex-direction: column;
+    }
+
+    input{
+        width: fit-content;
+    }
+}

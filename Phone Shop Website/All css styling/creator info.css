@@ -1,0 +1,53 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+.creator{
+    display: flex;
+    gap: 50px;    
+    justify-content: space-evenly;
+    align-items: center;
+
+    margin-left: 50px;
+    margin-top: 15px;
+}
+
+.creator section .img1{
+    width: 85%;
+    height: auto;
+}
+
+.img1{
+    margin-left: 55px;
+}
+
+.creator img{
+    align-items: center;
+}
+
+.creator p, .h2, .h3{
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+img:hover{
+    scale: 1.05;
+}
+
+@media screen and (max-width:996px) {
+    .creator{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .img2{
+        margin-left: 45px;
+    }
+}
